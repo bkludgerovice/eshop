@@ -7,3 +7,5 @@ Interní objednávky klubového oblečení pro členy: https://eshop.bkludgerovi
 - `fotky/` – ilustrace produktů; odkazy na ně patří do sloupce „Foto URL“ v Google Sheetu
 
 Data, sklad a objednávky běží v Google Sheetu s Apps Scriptem, ne v tomto repozitáři.
+
+Registrace na závody mají vlastní (soukromý) repozitář. Nasazení e-shopu záměrně vynechává složky `registrace/`, `registrace-test/` a `docs/` – na serveru je nikdy nepřepisuje.
